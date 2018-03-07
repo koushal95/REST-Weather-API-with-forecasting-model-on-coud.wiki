@@ -63,3 +63,21 @@ Response:
 Code  | Description
 --- | ---
 **204** | *Sucessfully deleted the weather information for specified date in the parameter.*
+
+### forecast
+This endpoint has forecasting feature for the next seven days. 
+
+#### GET
+/forecast/'date YYYYMMDD'
+
+Description: Forecasts the weather information for the next seven days starting with the date passed as parameter. The forecast is done using fbprophet.
+
+Parameter: The parameter value is a string of date in 'YYYYMMDD' format.
+
+Datatype: String.
+
+Response:
+
+Code  | Description
+--- | ---
+**200** | *Returns a JSON array containing weather information for the next seven days starting with the date passed as parameter.
